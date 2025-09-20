@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ADMIN DASHBOARD</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  </head>
+  <body>
+    <h1>ADMIN DASHBOARD</h1>
+    <br>
+    <h5>WELCOME {{current_user.name}}!!</h5>
+    <p class="d-inline-flex gap-1">
+  <a class="btn btn-primary" data-bs-toggle="collapse" href="#post" role="button" aria-expanded="false" aria-controls="collapseExample">
+    POST
+  </a>
+  <a class="btn btn-primary" data-bs-toggle="collapse" href="#contact" role="button" aria-expanded="false" aria-controls="collapseExample">
+   CONTACT
+  </a>
+  <a class="btn btn-primary" href="/editpost/0" role="button">
+   ADD NEW POST
+  </a>
+  <a href="/logout" class="btn btn-danger">LOGOUT</a>
+</p>
+<div class="collapse" id="post">
+  <div class="card card-body">
+   <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Post ID</th>
+      <th scope="col">Title</th>
+      <th scope="col">Action</th>
+    </tr>
+  </thead>
+  <tbody class="table-group-divider">
+    {% for i in posts %}
+    <tr>
+      <th scope="row">{{i.post_id}}</th>
+      <td>{{i.title}}</td>
+      <td><a href="/editpost/{{i.post_id}}"><button type=button class="btn btn-info">Edit</a>
+       <a href="/delete/{{i.post_id}}"><button type=button class="btn btn-danger">Delete</a>
+    </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+  </div>
+</div>
+<div class="collapse" id="contact">
+  <div class="card card-body">
+   <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">SL.NO</th>
+      <th scope="col">Name</th>
+       <th scope="col">E-mail</th>
+      <th scope="col">Action</th>
+    </tr>
+  </thead>
+  <tbody class="table-group-divider">
+    {% for i in contacts %}
+    <tr>
+      <th scope="row">{{i.sno}}</th>
+      <td>{{i.name}}</td>
+      <td>{{i.email}}</td>
+      <td><a href=""><button type=button class="btn btn-info">Edit</a>
+       <a href=""><button type=button class="btn btn-danger">Delete</a>
+    </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+  </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "previewLimit": 50,
+            "server": "localhost",
+            "driver": "PostgreSQL",
+            "name": "travelblog.jl",
+            "connectString": "postgresql://trarttechat123_user:8icYjiZ6unWOyXiJv6d78aQ358WMg0vZ@dpg-d2pj6gt6ubrc73cej7v0-a.oregon-postgres.render.com/trarttechat123"
+        }
+    ]
+}

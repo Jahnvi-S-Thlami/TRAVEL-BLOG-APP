@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}SIGN-UP{% endblock %}
+{% block body %}
+<div class="container">
+    <h1>SIGN-UP</h1>
+    {% with messages= get_flashed_messages() %}
+    {% if messages %}
+    <div>{{messages[0]}}GO TO<a href="{{url_for('login')}}">LOGIN PAGE</a></div>
+    {% endif %}
+    {% endwith %}
+    <form method="POST" action="">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="name">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <button type="Submit" class="button large">Sign Up</button>
+    </form>
+</div>
+{% endblock %}

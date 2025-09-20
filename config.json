@@ -1,0 +1,9 @@
+{
+    "parameters":{
+        "secret_key":"AlGoRythmArTTech@123@Jaani",
+        "local_server":true,
+        "local_uri":"postgresql://trarttechat123_user:8icYjiZ6unWOyXiJv6d78aQ358WMg0vZ@dpg-d2pj6gt6ubrc73cej7v0-a.oregon-postgres.render.com/trarttechat123",
+        "prod_uri":"postgresql://trarttechat123_user:8icYjiZ6unWOyXiJv6d78aQ358WMg0vZ@dpg-d2pj6gt6ubrc73cej7v0-a.oregon-postgres.render.com/trarttechat123",
+        "title":"TRAVEL TIME ADVENTURES"
+    }
+}
